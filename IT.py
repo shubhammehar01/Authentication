@@ -294,7 +294,7 @@ MySql = {
     "MySQL Purging Strategy deleting historical millions records without locks escalation using Chunk Deletes?": True,
     "MySQL Spatial Indexes (GIS Data) R-Tree lookup optimization spatial geographic coordinate queries?": True,
     "MySQL Foreign Keys constraint overhead on write performance vs application enforced relational integrity?": True,
-    "MySQL Full-Text Search (FT_MIN_WORD_LEN, Stopwords) Natural Language / Boolean Mode query optimization?": False,
+    "MySQL Full-Text Search (FT_MIN_WORD_LEN, Stopwords) Natural Language / Boolean Mode query optimization?": True,
     "MySQL Auto-Increment Lock Modes (`innodb_autoinc_lock_mode`) high concurrency batch insert locks contention fixes?": False,
     "MySQL Binlog Retention, Binlog Purging disk space exhaustion crashes prevention strategies?": False,
     "MySQL Character Sets (utf8mb4 vs utf8mb3) collation performance impact indexing key length limits?": False,
