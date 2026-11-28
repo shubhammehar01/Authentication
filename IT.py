@@ -502,7 +502,7 @@ DSA = {
     "Minimum Spanning Tree (MST): Prim's Algorithm vs Kruskal's Algorithm network cable layout optimization?": True,
     "String Matching Algorithms: KMP (Knuth-Morris-Pratt) Prefix Function vs Rabin-Karp Rolling Hash algorithm?": True,
     "Bit Manipulation: Single Number, Counting Bits, Subsets Generation XOR operations Bitmasks optimizations?": True,
-    "Intervals Problems: Merge Intervals, Insert Interval, Non-overlapping Intervals sorting greedy approach?": False,
+    "Intervals Problems: Merge Intervals, Insert Interval, Non-overlapping Intervals sorting greedy approach?": True,
     "Kadane's Algorithm: Maximum Subarray Sum linear time dynamic programming space optimization O(1)?": False,
     "LRU Cache (Least Recently Used) Design: Doubly Linked List + HashMap O(1) Get and Put implementation?": False,
     "LFU Cache (Least Frequently Used) Design: Double HashMaps + Doubly LinkedList Frequency buckets O(1)?": False,
