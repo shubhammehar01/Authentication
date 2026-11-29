@@ -36,7 +36,7 @@ AnimalPicture = {
     'Ants apne wajan se 50 guna zyada wajan utha sakti hain.': True,
     'Blue whale ki tongue ka wajan ek elephant jitna hota hai.': True,
     'Wolf pack ka ek strict social hierarchy system hota hai.': True,
-    'Eagle 3 km door se apne shikaar ko dekh sakta hai.': False,
+    'Eagle 3 km door se apne shikaar ko dekh sakta hai.': True,
     'Cat ki aawaz me 100 se zyada alag tarah ke tones hote hain.': False,
     'Dog ki smell power human se 10,000 guna zyada hoti hai.': False,
     'Squirrel ki teeth kabhi badhna band nahi karte.': False,
