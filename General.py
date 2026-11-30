@@ -37,7 +37,7 @@ AnimalPicture = {
     'Blue whale ki tongue ka wajan ek elephant jitna hota hai.': True,
     'Wolf pack ka ek strict social hierarchy system hota hai.': True,
     'Eagle 3 km door se apne shikaar ko dekh sakta hai.': True,
-    'Cat ki aawaz me 100 se zyada alag tarah ke tones hote hain.': False,
+    'Cat ki aawaz me 100 se zyada alag tarah ke tones hote hain.': True,
     'Dog ki smell power human se 10,000 guna zyada hoti hai.': False,
     'Squirrel ki teeth kabhi badhna band nahi karte.': False,
     'Goat ki rectangular pupils hoti hain jisse wide vision milta hai.': False,
