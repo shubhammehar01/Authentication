@@ -388,7 +388,7 @@ Docker = {
     "Docker Entrypoint vs CMD difference override behavior initialization scripts execution handling?": True,
     "Docker Logging Drivers: json-file, journald, fluentd, log-rotation policies disk space exhaustion prevention?": True,
     "Docker Container Healthcheck configuration (`HEALTHCHECK` directive) automated container auto-healing restart?": True,
-    "Docker Image Scanning Tools (Trivy, Grype, Docker Scout) vulnerability evaluation CI/CD pipeline integration?": False,
+    "Docker Image Scanning Tools (Trivy, Grype, Docker Scout) vulnerability evaluation CI/CD pipeline integration?": True,
     "Docker Container Zombie Processes PID 1 init process problem `tini` / `--init` signal handling termination?": False,
     "Docker Swarm vs Kubernetes basic container orchestration, services, stack deployments scaling trade-offs?": False,
     "Docker Buildx Multi-Architecture Images (amd64, arm64) cross-compilation pipeline deployment?": False,
