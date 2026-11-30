@@ -817,7 +817,7 @@ Redis = {
     "Redis Slowlog Analysis identifying blocking long-running commands (`KEYS *` alternative `SCAN`)?": True,
     "Redis Client-Side Caching (RESP3 Protocol) Invalidation Messages Local Application Cache Sync?": True,
     "Redis Hot Key Problem Detection / Mitigation Strategies Read Replicas Caching Local Buffering?": True,
-    "Redis Big Keys Problem (`--bigkeys`) Memory Latency Blocking Operations Deletion (`UNLINK` async)?": False,
+    "Redis Big Keys Problem (`--bigkeys`) Memory Latency Blocking Operations Deletion (`UNLINK` async)?": True,
     "Redis Cluster Hash Slots Distribution (16384 slots) Hash Tags `{user100}` co-locating keys?": False,
     "Redis Security Hardening: TLS Encryption, Auth Passwords, Renaming/Disabling Dangerous Commands (`FLUSHALL`)?": False,
     "Redis Cache Penetration Attack Prevention: Bloom Filters / Null Value Caching strategies?": False,
