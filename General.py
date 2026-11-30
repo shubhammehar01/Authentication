@@ -87,7 +87,7 @@ War = {
     'Aircraft carriers samundar me chalte-firte air base hote hain.': True,
     'Stealth aircraft radar ki pakad me nahi aate hain.': True,
     'Military satellites global positioning aur communication ke liye hoti hain.': True,
-    'Medal of Honor bravery ke liye diya jane wala top award hai.': False,
+    'Medal of Honor bravery ke liye diya jane wala top award hai.': True,
     'Pyrrhic victory aisi jeet hoti hai jisme nuksan bahut zyada hota hai.': False,
     'Treaty of Versailles ne WWI ko khatam kiya tha.': False,
     'Blitzkrieg tactic fast German military attack ke liye thi.': False,
