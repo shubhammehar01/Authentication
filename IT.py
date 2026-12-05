@@ -922,7 +922,7 @@ MicroservicesArchitecture = {
     "Database Per Microservice Pattern Polyglot Persistence Join Data Across Services Resolution?": True,
     "Distributed Caching Strategies Invalidation In-Memory vs Shared Caching Layer Data Stale Prevention?": True,
     "Service Mesh Architecture (Istio, Linkerd) Sidecar Proxy Control Plane Traffic Routing Mutual TLS (mTLS)?": True,
-    "Microservices Deployment Strategies: Blue-Green Deployments, Canary Releases, Rolling Updates Deployment Risk Mitigation?": False,
+    "Microservices Deployment Strategies: Blue-Green Deployments, Canary Releases, Rolling Updates Deployment Risk Mitigation?": True,
     "Domain-Driven Design (DDD) Bounded Contexts Domain Events Ubiquitous Language Service Boundaries Mapping?": False,
     "Distributed Lock Management Across Services Redlock Zookeeper Consensus State Synchronization?": False,
     "Zero Trust Security Model mTLS Service-to-Service Authentication OAuth2 Token Exchange Protocol (JWT)?": False,
