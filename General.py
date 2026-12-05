@@ -559,7 +559,7 @@ RoketSatellite = {
     'Solar panels satellites ko electricity provide karte hain.': True,
     'Rocket propulsion Newton ke third law par work karta hai.': True,
     'Liquid propellant rockets me fuel aur oxidizer tanks hote hain.': True,
-    'Solid rocket boosters initial thrust provide karte hain.': False,
+    'Solid rocket boosters initial thrust provide karte hain.': True,
     'Escape velocity earth ki gravity overcome karne ke liye zaroori hai.': False,
     'Payload wo weight hota hai jo rocket space me carry karta hai.': False,
     'Countdown sequence launch se pehle sare systems check karta hai.': False,
