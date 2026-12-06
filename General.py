@@ -39,7 +39,7 @@ AnimalPicture = {
     'Eagle 3 km door se apne shikaar ko dekh sakta hai.': True,
     'Cat ki aawaz me 100 se zyada alag tarah ke tones hote hain.': True,
     'Dog ki smell power human se 10,000 guna zyada hoti hai.': True,
-    'Squirrel ki teeth kabhi badhna band nahi karte.': False,
+    'Squirrel ki teeth kabhi badhna band nahi karte.': True,
     'Goat ki rectangular pupils hoti hain jisse wide vision milta hai.': False,
     'Hippopotamus paani ke andar bhi saans rok kar so sakta hai.': False,
     'Rabbit bina apna sir gumaaye piche ka bhi dekh sakta hai.': False,
