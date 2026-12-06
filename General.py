@@ -194,7 +194,7 @@ NaturalDisaster = {
     'Limnic eruption lake ke andar se gas release hone se hota hai.': True,
     'Pyroclastic flow volcano se nikli hot gas aur ash hoti hai.': True,
     'Epicenter earthquake ka surface point hota hai.': True,
-    'Fault lines tectonic plates ke boundaries hoti hain.': False,
+    'Fault lines tectonic plates ke boundaries hoti hain.': True,
     'Emergency kits natural disaster ke time life save karti hain.': False,
     'Meteorological departments weather forecasting karte hain.': False,
     'Red cross disaster relief operations me lead karti hai.': False,
