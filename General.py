@@ -305,7 +305,7 @@ factoryEngineers = {
     'Green manufacturing eco-friendly processes adopt karti hai.': True,
     'Zero waste factories environmental impact minimize karti hain.': True,
     'Packaging machines products ko fast pack karti hain.': True,
-    'Warehouse automation inventory management easy banata hai.': False,
+    'Warehouse automation inventory management easy banata hai.': True,
     'Forklifts pallets transport karne ke liye use hote hain.': False,
     'Cranes heavy machinery lift karne me help karti hain.': False,
     'Industrial engineering process optimization par work karti hai.': False,
