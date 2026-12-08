@@ -925,7 +925,7 @@ MicroservicesArchitecture = {
     "Microservices Deployment Strategies: Blue-Green Deployments, Canary Releases, Rolling Updates Deployment Risk Mitigation?": True,
     "Domain-Driven Design (DDD) Bounded Contexts Domain Events Ubiquitous Language Service Boundaries Mapping?": True,
     "Distributed Lock Management Across Services Redlock Zookeeper Consensus State Synchronization?": True,
-    "Zero Trust Security Model mTLS Service-to-Service Authentication OAuth2 Token Exchange Protocol (JWT)?": False,
+    "Zero Trust Security Model mTLS Service-to-Service Authentication OAuth2 Token Exchange Protocol (JWT)?": True,
     "Contract Testing Consumer-Driven Contracts (Pact Framework) API Schema Evolution Breaking Changes Prevention?": False,
     "Asynchronous Event-Driven Microservices Backpressure Management Message Dead Letter Queues (DLQ)?": False,
     "Microservices Health Check Patterns Liveness, Readiness, Startup Probes Kubernetes Pod Lifecycle?": False,
