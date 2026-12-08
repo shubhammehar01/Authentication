@@ -195,7 +195,7 @@ NaturalDisaster = {
     'Pyroclastic flow volcano se nikli hot gas aur ash hoti hai.': True,
     'Epicenter earthquake ka surface point hota hai.': True,
     'Fault lines tectonic plates ke boundaries hoti hain.': True,
-    'Emergency kits natural disaster ke time life save karti hain.': False,
+    'Emergency kits natural disaster ke time life save karti hain.': True,
     'Meteorological departments weather forecasting karte hain.': False,
     'Red cross disaster relief operations me lead karti hai.': False,
     'Building codes earthquake-resistant structures ke liye hote hain.': False,
