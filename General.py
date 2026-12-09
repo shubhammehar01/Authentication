@@ -148,7 +148,7 @@ IndiaPak = {
     'Kashmir issue UN security council resolutions me discuss hua hai.': True,
     'Aman Ki Asha initiative media houses ne start kiya tha.': True,
     'Nobel Peace Prize winners me shared values ki baatein hui hain.': True,
-    'Diaspora communities abroad me aapas me milti hain.': False,
+    'Diaspora communities abroad me aapas me milti hain.': True,
     'Military hotlines emergency communication ke liye hoti hain.': False,
     'SAARC summit regional cooperation ke liye platform raha hai.': False,
     'Traditional food items jaise Samosa aur Jalebi common hain.': False,
