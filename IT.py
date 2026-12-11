@@ -553,7 +553,7 @@ SystemDesign = {
     "Search Engine Auto-Complete / Typeahead System Design: Trie Data Structure Caching Multi-node Partitioning?": True,
     "Key-Value Store Design (DynamoDB/Cassandra style): LSM Trees vs B-Trees, Write Path, Read Path, Hinted Handoff?": True,
     "Metrics Aggregation / Monitoring System Design (Prometheus/Grafana): Time-Series Database (TSDB), Push vs Pull?": True,
-    "Distributed Lock Manager Design: Redis Redlock vs Zookeeper Ephemeral Sequential Nodes Consensus?": False,
+    "Distributed Lock Manager Design: Redis Redlock vs Zookeeper Ephemeral Sequential Nodes Consensus?": True,
     "Collaborative Real-time Text Editor Design (Google Docs): Operational Transformation (OT) vs CRDTs?": False,
     "Distributed Logging & Tracing System Design (ELK/Jaeger): Trace ID Propagation, Log Collectors, Sampling?": False,
     "E-Commerce Shopping Cart System Design: Session Storage, Guest Caching, Persistent DB Sync Strategy?": False,
