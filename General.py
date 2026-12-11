@@ -524,7 +524,7 @@ PoliceSearching = {
     'PCR vans emergency me sabse pehle spot par pahunchti hain.': True,
     'Blue corner notice international enquiries ke liye hota hai.': True,
     'Red corner notice wanted criminals arrest karne ke liye hota hai.': True,
-    'Autopsy reports death cause determine karti hain.': False,
+    'Autopsy reports death cause determine karti hain.': True,
     'Toxicology tests poison ya drugs detect karte hain.': False,
     'Blood spatter analysis crime scene reconstruction me help karta hai.': False,
     'Footprint casting shoe tracks match karne ke liye hoti hai.': False,
