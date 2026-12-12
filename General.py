@@ -411,7 +411,7 @@ FlyVehicles = {
     'Flaps takeoff aur landing ke waqt lift increase karte hain.': True,
     'Rudder plane ko left ya right turn karne me help karta hai.': True,
     'Elevators pitch control ke liye horizontal tails par hote hain.': True,
-    'Ailerons roll control ke liye wings par hote hain.': False,
+    'Ailerons roll control ke liye wings par hote hain.': True,
     'Helicopter rotor blades lift aur thrust dono generate karte hain.': False,
     'Tiltrotor aircraft plane aur helicopter dono ki tarah fly karte hain.': False,
     'Quadcopters 4 rotors se balance aur stability paate hain.': False,
