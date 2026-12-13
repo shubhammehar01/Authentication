@@ -462,7 +462,7 @@ GandhiMarch = {
     '2 October Gandhi Jayanti International Non-Violence day ban gaya.': True,
     'South Africa me bhi Gandhi ji ne racial discrimination ke against fight ki thi.': True,
     'Natal Indian Congress founding me unka role tha.': True,
-    'Tolstoy Farm South Africa me establish ki gayi thi.': False,
+    'Tolstoy Farm South Africa me establish ki gayi thi.': True,
     'Phoenix Settlement bhi wahi banayi gayi thi.': False,
     'Mahatma title unhe Rabindranath Tagore ne diya tha.': False,
     'Father of the Nation unhe Netaji Subhas Chandra Bose ne kaha tha.': False,
