@@ -774,7 +774,7 @@ Git = {
     "Git Internal Architecture: DAG (Directed Acyclic Graph), Blobs, Trees, Commits, Annotated Tags?": True,
     "Git Clone Options (`--depth 1` Shallow Clone, `--sparse` Sparse Checkout) huge repository clone speedups?": True,
     "Git Push Force Safeguards (`git push --force-with-lease`) overwriting remote changes prevention?": True,
-    "Git Tagging: Lightweight vs Annotated Tags production release versioning tags management?": False,
+    "Git Tagging: Lightweight vs Annotated Tags production release versioning tags management?": True,
     "Git Clean (`git clean -fd`) removing untracked files build artifacts working directory cleanup?": False,
     "Git Monorepo Management Tooling (Nx, Turborepo, Lerna) partial checkout performance scaling?": False,
     "Git Commit Message Conventions (Conventional Commits) Automated Semantic Versioning Changelog generation?": False,
