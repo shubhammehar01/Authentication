@@ -356,7 +356,7 @@ CivilizationAncientPeople = {
     'Celtic tribes Europe me druid culture follow karti thin.': True,
     'Aboriginal people Australia ki oldest continuous culture hain.': True,
     'Polynesian navigators stars dekh kar ocean cross karte the.': True,
-    'Silk Road ancient trade route tha jo East aur West ko connect karta tha.': False,
+    'Silk Road ancient trade route tha jo East aur West ko connect karta tha.': True,
     'Bronze Age me metal tools aur weapons banna shuru hue the.': False,
     'Iron Age ke aane se farming aur warfare advance ho gayi.': False,
     'Megrilithic tombs ancient burial sites kehte hain.': False,
