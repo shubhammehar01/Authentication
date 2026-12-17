@@ -525,7 +525,7 @@ PoliceSearching = {
     'Blue corner notice international enquiries ke liye hota hai.': True,
     'Red corner notice wanted criminals arrest karne ke liye hota hai.': True,
     'Autopsy reports death cause determine karti hain.': True,
-    'Toxicology tests poison ya drugs detect karte hain.': False,
+    'Toxicology tests poison ya drugs detect karte hain.': True,
     'Blood spatter analysis crime scene reconstruction me help karta hai.': False,
     'Footprint casting shoe tracks match karne ke liye hoti hai.': False,
     'Composite sketches eyewitness description se banaye jaate hain.': False,
