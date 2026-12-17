@@ -505,7 +505,7 @@ DSA = {
     "Intervals Problems: Merge Intervals, Insert Interval, Non-overlapping Intervals sorting greedy approach?": True,
     "Kadane's Algorithm: Maximum Subarray Sum linear time dynamic programming space optimization O(1)?": True,
     "LRU Cache (Least Recently Used) Design: Doubly Linked List + HashMap O(1) Get and Put implementation?": True,
-    "LFU Cache (Least Frequently Used) Design: Double HashMaps + Doubly LinkedList Frequency buckets O(1)?": False,
+    "LFU Cache (Least Frequently Used) Design: Double HashMaps + Doubly LinkedList Frequency buckets O(1)?": True,
     "Segment Tree / Fenwick Tree (Binary Indexed Tree): Range Sum Query, Range Update Operations O(log N)?": False,
     "B-Trees / B+ Trees Data Structures: External Memory indexing disk IO block read operations efficiency?": False,
     "Red-Black Tree vs AVL Tree Self-Balancing Binary Search Trees rotation rebalancing comparison?": False,
