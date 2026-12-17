@@ -151,7 +151,7 @@ IndiaPak = {
     'Diaspora communities abroad me aapas me milti hain.': True,
     'Military hotlines emergency communication ke liye hoti hain.': True,
     'SAARC summit regional cooperation ke liye platform raha hai.': True,
-    'Traditional food items jaise Samosa aur Jalebi common hain.': False,
+    'Traditional food items jaise Samosa aur Jalebi common hain.': True,
     'Folk tales aur poetry me Heer-Ranjha ki kahani famous hai.': False,
     'Dono desho me youth population ka bada percentage hai.': False,
     'Environmental issues jaise smog shared problem hain.': False,
