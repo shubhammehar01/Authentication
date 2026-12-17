@@ -229,7 +229,7 @@ SpringBoot = {
     "Spring Boot Microservices Distributed Tracing with Micrometer Tracing / Zipkin / OpenTelemetry traceId injection?": True,
     "Spring Event Driven Architecture (`ApplicationEventPublisher`, `@EventListener`, `@TransactionalEventListener`) decoupling domain events?": True,
     "Spring Boot Virtual Threads (Java 21 Project Loom) configuration throughput performance benchmarking?": True,
-    "Spring Cloud API Gateway routing, dynamic rate-limiting, authentication token relay filter configuration?": False,
+    "Spring Cloud API Gateway routing, dynamic rate-limiting, authentication token relay filter configuration?": True,
     "Spring Security OAuth2 Social Login and Resource Server JWT token validation authorization pipeline?": False,
     "Spring Data JPA Dirty Checking, First-Level Cache (Persistence Context), Detached Entities lifecycle state transitions?": False,
     "Spring Boot Native Image compilation using GraalVM startup time reduction and memory footprint drop trade-offs?": False,
