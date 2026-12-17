@@ -463,7 +463,7 @@ GandhiMarch = {
     'South Africa me bhi Gandhi ji ne racial discrimination ke against fight ki thi.': True,
     'Natal Indian Congress founding me unka role tha.': True,
     'Tolstoy Farm South Africa me establish ki gayi thi.': True,
-    'Phoenix Settlement bhi wahi banayi gayi thi.': False,
+    'Phoenix Settlement bhi wahi banayi gayi thi.': True,
     'Mahatma title unhe Rabindranath Tagore ne diya tha.': False,
     'Father of the Nation unhe Netaji Subhas Chandra Bose ne kaha tha.': False,
     'Chauri Chaura incident ke baad non-cooperation roka gaya tha.': False,
