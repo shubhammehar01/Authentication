@@ -150,7 +150,7 @@ IndiaPak = {
     'Nobel Peace Prize winners me shared values ki baatein hui hain.': True,
     'Diaspora communities abroad me aapas me milti hain.': True,
     'Military hotlines emergency communication ke liye hoti hain.': True,
-    'SAARC summit regional cooperation ke liye platform raha hai.': False,
+    'SAARC summit regional cooperation ke liye platform raha hai.': True,
     'Traditional food items jaise Samosa aur Jalebi common hain.': False,
     'Folk tales aur poetry me Heer-Ranjha ki kahani famous hai.': False,
     'Dono desho me youth population ka bada percentage hai.': False,
