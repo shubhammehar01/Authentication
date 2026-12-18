@@ -464,7 +464,7 @@ GandhiMarch = {
     'Natal Indian Congress founding me unka role tha.': True,
     'Tolstoy Farm South Africa me establish ki gayi thi.': True,
     'Phoenix Settlement bhi wahi banayi gayi thi.': True,
-    'Mahatma title unhe Rabindranath Tagore ne diya tha.': False,
+    'Mahatma title unhe Rabindranath Tagore ne diya tha.': True,
     'Father of the Nation unhe Netaji Subhas Chandra Bose ne kaha tha.': False,
     'Chauri Chaura incident ke baad non-cooperation roka gaya tha.': False,
     'Rowlatt Act ke against protest nationwide hua tha.': False,
