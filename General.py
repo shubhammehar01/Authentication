@@ -307,7 +307,7 @@ factoryEngineers = {
     'Packaging machines products ko fast pack karti hain.': True,
     'Warehouse automation inventory management easy banata hai.': True,
     'Forklifts pallets transport karne ke liye use hote hain.': True,
-    'Cranes heavy machinery lift karne me help karti hain.': False,
+    'Cranes heavy machinery lift karne me help karti hain.': True,
     'Industrial engineering process optimization par work karti hai.': False,
     'Root cause analysis machine failure ke real reason find karta hai.': False,
     'Standard Operating Procedures (SOPs) quality maintain rakhti hain.': False,
