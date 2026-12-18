@@ -358,7 +358,7 @@ CivilizationAncientPeople = {
     'Polynesian navigators stars dekh kar ocean cross karte the.': True,
     'Silk Road ancient trade route tha jo East aur West ko connect karta tha.': True,
     'Bronze Age me metal tools aur weapons banna shuru hue the.': True,
-    'Iron Age ke aane se farming aur warfare advance ho gayi.': False,
+    'Iron Age ke aane se farming aur warfare advance ho gayi.': True,
     'Megrilithic tombs ancient burial sites kehte hain.': False,
     'Terracotta Army China me emperor ke sath bury ki gayi thi.': False,
     'Machu Picchu Inca city high mountains par sthit hai.': False,
