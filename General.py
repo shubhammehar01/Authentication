@@ -253,7 +253,7 @@ SeaCreature = {
     'Whale shark duniya ki sabse badi fish hai jo harmless plankton khati hai.': True,
     'Dolphin high frequency clicks se echolocation use karti hai.': True,
     'Narwhal ko ocean ka unicorn kaha jata hai unke long tusk ki wajah se.': True,
-    'Sea otter shell todne ke liye stones use karte hain.': False,
+    'Sea otter shell todne ke liye stones use karte hain.': True,
     'Pelican samundar ke upar se dive karke fish pakadte hain.': False,
     'Albatross bina wings hillae ghanto tak fly kar sakte hain.': False,
     'Penguin underwater fast swim karte hain wings ki jagah flippers se.': False,
