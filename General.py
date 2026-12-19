@@ -308,7 +308,7 @@ factoryEngineers = {
     'Warehouse automation inventory management easy banata hai.': True,
     'Forklifts pallets transport karne ke liye use hote hain.': True,
     'Cranes heavy machinery lift karne me help karti hain.': True,
-    'Industrial engineering process optimization par work karti hai.': False,
+    'Industrial engineering process optimization par work karti hai.': True,
     'Root cause analysis machine failure ke real reason find karta hai.': False,
     'Standard Operating Procedures (SOPs) quality maintain rakhti hain.': False,
     'Shift scheduling 24/7 production ensure karti hai.': False,
