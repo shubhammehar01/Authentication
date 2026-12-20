@@ -675,7 +675,7 @@ ScientistExperiments = {
     'Hershey-Chase experiment DNA ko genetic material confirm karta hai.': True,
     'Franklin X-ray crystallography se DNA structure discover karne me help ki.': True,
     'Millikan oil drop experiment electron charge measure karta hai.': True,
-    'Rutherford gold foil experiment atom ke nucleus ko discover karta hai.': False,
+    'Rutherford gold foil experiment atom ke nucleus ko discover karta hai.': True,
     'J.J. Thomson cathode ray tube se electron find kiya tha.': False,
     'Bohr atomic model quantum orbits explain karta hai.': False,
     'Periodic table Mendeleev ne elements arrange karke banai thi.': False,
