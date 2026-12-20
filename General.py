@@ -562,7 +562,7 @@ RoketSatellite = {
     'Solid rocket boosters initial thrust provide karte hain.': True,
     'Escape velocity earth ki gravity overcome karne ke liye zaroori hai.': True,
     'Payload wo weight hota hai jo rocket space me carry karta hai.': True,
-    'Countdown sequence launch se pehle sare systems check karta hai.': False,
+    'Countdown sequence launch se pehle sare systems check karta hai.': True,
     'Mission control center rocket launch ko monitor karta hai.': False,
     'Telemetry data real-time rocket health send karta hai ground par.': False,
     'Fairing rocket ke top par satellite ko aerodynamic protection deti hai.': False,
