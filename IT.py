@@ -231,7 +231,7 @@ SpringBoot = {
     "Spring Boot Virtual Threads (Java 21 Project Loom) configuration throughput performance benchmarking?": True,
     "Spring Cloud API Gateway routing, dynamic rate-limiting, authentication token relay filter configuration?": True,
     "Spring Security OAuth2 Social Login and Resource Server JWT token validation authorization pipeline?": True,
-    "Spring Data JPA Dirty Checking, First-Level Cache (Persistence Context), Detached Entities lifecycle state transitions?": False,
+    "Spring Data JPA Dirty Checking, First-Level Cache (Persistence Context), Detached Entities lifecycle state transitions?": True,
     "Spring Boot Native Image compilation using GraalVM startup time reduction and memory footprint drop trade-offs?": False,
     "Spring Boot Custom Starter creation `@ConditionalOnProperty`, `@ConditionalOnClass` dependency encapsulation?": False,
     "Spring Batch jobs architecture ItemReader, ItemProcessor, ItemWriter chunk-based processing fault tolerance restartability?": False,
