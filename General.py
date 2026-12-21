@@ -413,7 +413,7 @@ FlyVehicles = {
     'Elevators pitch control ke liye horizontal tails par hote hain.': True,
     'Ailerons roll control ke liye wings par hote hain.': True,
     'Helicopter rotor blades lift aur thrust dono generate karte hain.': True,
-    'Tiltrotor aircraft plane aur helicopter dono ki tarah fly karte hain.': False,
+    'Tiltrotor aircraft plane aur helicopter dono ki tarah fly karte hain.': True,
     'Quadcopters 4 rotors se balance aur stability paate hain.': False,
     'Agricultural drones fields me pesticide spray karne ke liye use hote hain.': False,
     'Search and rescue drones disaster sites par search me help karte hain.': False,
