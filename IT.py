@@ -447,7 +447,7 @@ AWS = {
     "AWS Cost Optimization: Savings Plans, Reserved Instances (RI), Spot Instances Auto Scaling fault tolerance?": True,
     "AWS SQS (Simple Queue Service) Standard vs FIFO queues Dead Letter Queues (DLQ) visibility timeout handling?": True,
     "AWS SNS (Simple Notification Service) Pub/Sub fan-out architecture SQS Lambda HTTP targets integration?": True,
-    "AWS EventBridge (CloudWatch Events) Event-Driven Architecture microservices event bus routing filtering?": False,
+    "AWS EventBridge (CloudWatch Events) Event-Driven Architecture microservices event bus routing filtering?": True,
     "AWS CloudTrail API Logging Security Auditing, GuardDuty Threat Detection Automated Remediation actions?": False,
     "AWS Infrastructure as Code (IaC): Terraform vs AWS CloudFormation / CDK drift detection state locking?": False,
     "AWS VPC Peering vs AWS Transit Gateway multi-VPC enterprise network routing hub-and-spoke setup?": False,
