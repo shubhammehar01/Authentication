@@ -678,7 +678,7 @@ ScientistExperiments = {
     'Rutherford gold foil experiment atom ke nucleus ko discover karta hai.': True,
     'J.J. Thomson cathode ray tube se electron find kiya tha.': True,
     'Bohr atomic model quantum orbits explain karta hai.': True,
-    'Periodic table Mendeleev ne elements arrange karke banai thi.': False,
+    'Periodic table Mendeleev ne elements arrange karke banai thi.': True,
     'Haber-Bosch process synthetic ammonia fertilizer banati hai.': False,
     'Polymers aur plastics ki discovery modern material science badal di.': False,
     'Superconductivity experiments extremely low temperatures par hote hain.': False,
