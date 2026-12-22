@@ -526,7 +526,7 @@ PoliceSearching = {
     'Red corner notice wanted criminals arrest karne ke liye hota hai.': True,
     'Autopsy reports death cause determine karti hain.': True,
     'Toxicology tests poison ya drugs detect karte hain.': True,
-    'Blood spatter analysis crime scene reconstruction me help karta hai.': False,
+    'Blood spatter analysis crime scene reconstruction me help karta hai.': True,
     'Footprint casting shoe tracks match karne ke liye hoti hai.': False,
     'Composite sketches eyewitness description se banaye jaate hain.': False,
     'Stolen vehicle tracking GPS systems se hoti hai.': False,
