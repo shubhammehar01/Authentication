@@ -346,7 +346,7 @@ React = {
     "React Synthetic Events System Event Delegation cross-browser consistency native event mapping?": True,
     "React Prop Drilling solutions Context API vs State Management libraries vs Component Composition?": True,
     "React Strict Mode double rendering execution detection side-effects detection in development?": True,
-    "React Server Side Rendering (SSR) vs Static Site Generation (SSG) vs Incremental Static Regeneration (ISR)?": False,
+    "React Server Side Rendering (SSR) vs Static Site Generation (SSG) vs Incremental Static Regeneration (ISR)?": True,
     "React Forwarding Refs (`React.forwardRef`, `useImperativeHandle`) child component imperative API exposure?": False,
     "React Key Prop importance list elements rendering reconciliation algorithm ID mutation warnings fix?": False,
     "React Micro-Frontend Architecture routing, global state sharing, CSS isolation strategies?": False,
