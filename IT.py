@@ -128,7 +128,7 @@ JavaScript = {
     "Optional Chaining (?.) aur Nullish Coalescing (??) falsy logic zero/empty-strings bugs avoid karne me kaise effective hain?": True,
     "Async/Await syntactic sugar underlying Promises execution errors ko try/catch hierarchy me catch karne ka strategy kya hai?": True,
     "XSS (Cross-Site Scripting) vulnerabilities client JS injection se prevent karne ke liye innerHTML avoid karke Sanitization kaise karein?": True,
-    "CSRF (Cross-Site Request Forgery) protection headers aur SameSite Cookie attributes JavaScript apps me security compliance kaise build karte hain?": False,
+    "CSRF (Cross-Site Request Forgery) protection headers aur SameSite Cookie attributes JavaScript apps me security compliance kaise build karte hain?": True,
     "JavaScript Generators and Iterators (`function*`) lazy sequence processing pipelines memory bounded processing me kaise build karein?": False,
     "IndexedDB async storage browser side large structured transactional data offline store karne ke liye LocalStorage se better kyun hai?": False,
     "Symbol Primitive Data Type property collision isolation and global registry metaprogramming me kaise use karein?": False,
