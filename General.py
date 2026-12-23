@@ -628,7 +628,7 @@ Machines = {
     'Concrete mixers cement, sand aur water mix karte hain.': True,
     'Tractors agricultural fields me farming operations karte hain.': True,
     'Harvesters crops cutting aur threshing ek sath karte hain.': True,
-    'Printing presses newspapers aur books mass print karti hain.': False,
+    'Printing presses newspapers aur books mass print karti hain.': True,
     'ATM machines cash dispensing ke liye automated systems hain.': False,
     'Vending machines coins ya cards se items deliver karti hain.': False,
     'Washing machines clothes cleaning automate karti hain.': False,
