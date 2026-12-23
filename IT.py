@@ -870,7 +870,7 @@ RestAPIDesign = {
     "REST API File Upload / Download Streaming Attachments Multipart Form Data vs Presigned S3 URLs?": True,
     "Cross-Origin Resource Sharing (CORS) Security Preflight `OPTIONS` Request Origin Headers Authorization?": True,
     "API Gateway Pattern Request Routing, SSL Termination, Authentication Offloading, Request Aggregation?": True,
-    "REST API vs GraphQL vs gRPC comparison Protocol Buffers Payload Size Network Latency Use Cases?": False,
+    "REST API vs GraphQL vs gRPC comparison Protocol Buffers Payload Size Network Latency Use Cases?": True,
     "REST API Open API / Swagger Specification Automated Contract Documentation Client SDK Generation?": False,
     "REST API Payload Compression Gzip / Brotli Accept-Encoding Content-Encoding Headers Setup?": False,
     "REST API Testing Contract Testing (Pact Framework) Producer-Consumer API Compatibility Automation?": False,
