@@ -564,7 +564,7 @@ RoketSatellite = {
     'Payload wo weight hota hai jo rocket space me carry karta hai.': True,
     'Countdown sequence launch se pehle sare systems check karta hai.': True,
     'Mission control center rocket launch ko monitor karta hai.': True,
-    'Telemetry data real-time rocket health send karta hai ground par.': False,
+    'Telemetry data real-time rocket health send karta hai ground par.': True,
     'Fairing rocket ke top par satellite ko aerodynamic protection deti hai.': False,
     'Stages separation ke baad empty tanks drop kar diye jaate hain.': False,
     'Orbital insertion satellite ko target orbit me place karta hai.': False,
