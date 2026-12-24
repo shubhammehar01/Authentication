@@ -776,7 +776,7 @@ Git = {
     "Git Push Force Safeguards (`git push --force-with-lease`) overwriting remote changes prevention?": True,
     "Git Tagging: Lightweight vs Annotated Tags production release versioning tags management?": True,
     "Git Clean (`git clean -fd`) removing untracked files build artifacts working directory cleanup?": True,
-    "Git Monorepo Management Tooling (Nx, Turborepo, Lerna) partial checkout performance scaling?": False,
+    "Git Monorepo Management Tooling (Nx, Turborepo, Lerna) partial checkout performance scaling?": True,
     "Git Commit Message Conventions (Conventional Commits) Automated Semantic Versioning Changelog generation?": False,
     "Git Default Editor Configuration, Alias Configuration workflow command shortcuts customization?": False,
     "Git Diff comparisons (`git diff index working`, `git diff branchA..branchB`, `branchA...branchB`)?": False,
