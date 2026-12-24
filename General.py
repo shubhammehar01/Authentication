@@ -679,7 +679,7 @@ ScientistExperiments = {
     'J.J. Thomson cathode ray tube se electron find kiya tha.': True,
     'Bohr atomic model quantum orbits explain karta hai.': True,
     'Periodic table Mendeleev ne elements arrange karke banai thi.': True,
-    'Haber-Bosch process synthetic ammonia fertilizer banati hai.': False,
+    'Haber-Bosch process synthetic ammonia fertilizer banati hai.': True,
     'Polymers aur plastics ki discovery modern material science badal di.': False,
     'Superconductivity experiments extremely low temperatures par hote hain.': False,
     'Nuclear fission experiments atomic energy discover karte hain.': False,
