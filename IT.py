@@ -180,7 +180,7 @@ SQL = {
     "UPSERT operations (INSERT ON CONFLICT / MERGE INTO) atomic concurrency updates handling without key collisions?": True,
     "Database Deadlock identification analysis DB engine locks trace detection resolution strategies?": True,
     "Full-Text Search Indexing (TSVECTOR, MATCH AGAINST) unstructured text search LIKE '%keyword%' slow query replacements?": True,
-    "Materialized Views automatic refresh indexing caching aggregation dashboards performance optimization?": False,
+    "Materialized Views automatic refresh indexing caching aggregation dashboards performance optimization?": True,
     "Database Migration Tools (Flyway / Liquibase) schema versioning automated CI/CD pipeline rollbacks handling?": False,
     "WAL (Write-Ahead Logging) / Redo-Undo Logs role in Database Recovery and Crash Consistency restoration?": False,
     "N+1 Query Problem ORM mapping queries lazy loading identification and JOIN FETCH resolution?": False,
