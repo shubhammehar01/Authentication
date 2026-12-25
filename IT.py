@@ -705,7 +705,7 @@ OOPs = {
     "Design Patterns: Decorator Pattern Adding Responsibilities Dynamically Object Wrapper Inheritance Alternative?": True,
     "Design Patterns: Adapter Pattern Legacy Code Wrapper Incompatible Interface Bridges Integration?": True,
     "Design Patterns: Builder Pattern Complex Object Creation Method Chaining Immutability Enforcement?": True,
-    "Design Patterns: Proxy Pattern Virtual Proxy, Protection Proxy, Dynamic Remote Proxies?": False,
+    "Design Patterns: Proxy Pattern Virtual Proxy, Protection Proxy, Dynamic Remote Proxies?": True,
     "Design Patterns: Facade Pattern Simplifying Complex Subsystem Interfaces Client Abstraction?": False,
     "Design Patterns: Chain of Responsibility Request Handler Pipeline Logging Security Filters?": False,
     "Design Patterns: Command Pattern Encapsulating Requests Undo/Redo Queue Operations?": False,
