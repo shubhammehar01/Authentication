@@ -630,7 +630,7 @@ Machines = {
     'Harvesters crops cutting aur threshing ek sath karte hain.': True,
     'Printing presses newspapers aur books mass print karti hain.': True,
     'ATM machines cash dispensing ke liye automated systems hain.': True,
-    'Vending machines coins ya cards se items deliver karti hain.': False,
+    'Vending machines coins ya cards se items deliver karti hain.': True,
     'Washing machines clothes cleaning automate karti hain.': False,
     'Refrigerators cooling technology se food fresh rakhte hain.': False,
     'Air conditioners temperature aur humidity control karte hain.': False,
