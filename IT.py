@@ -296,7 +296,7 @@ MySql = {
     "MySQL Foreign Keys constraint overhead on write performance vs application enforced relational integrity?": True,
     "MySQL Full-Text Search (FT_MIN_WORD_LEN, Stopwords) Natural Language / Boolean Mode query optimization?": True,
     "MySQL Auto-Increment Lock Modes (`innodb_autoinc_lock_mode`) high concurrency batch insert locks contention fixes?": True,
-    "MySQL Binlog Retention, Binlog Purging disk space exhaustion crashes prevention strategies?": False,
+    "MySQL Binlog Retention, Binlog Purging disk space exhaustion crashes prevention strategies?": True,
     "MySQL Character Sets (utf8mb4 vs utf8mb3) collation performance impact indexing key length limits?": False,
     "MySQL Table Maintenance: `OPTIMIZE TABLE` reclaiming unused space fragmented B-Tree pages compaction?": False,
     "MySQL Read Replicas Scaling: Read-Write splitting database proxy application layer integration?": False,
