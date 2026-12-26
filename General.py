@@ -196,7 +196,7 @@ NaturalDisaster = {
     'Epicenter earthquake ka surface point hota hai.': True,
     'Fault lines tectonic plates ke boundaries hoti hain.': True,
     'Emergency kits natural disaster ke time life save karti hain.': True,
-    'Meteorological departments weather forecasting karte hain.': False,
+    'Meteorological departments weather forecasting karte hain.': True,
     'Red cross disaster relief operations me lead karti hai.': False,
     'Building codes earthquake-resistant structures ke liye hote hain.': False,
     'Evacuation plans disaster management ka important part hain.': False,
