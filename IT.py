@@ -507,7 +507,7 @@ DSA = {
     "LRU Cache (Least Recently Used) Design: Doubly Linked List + HashMap O(1) Get and Put implementation?": True,
     "LFU Cache (Least Frequently Used) Design: Double HashMaps + Doubly LinkedList Frequency buckets O(1)?": True,
     "Segment Tree / Fenwick Tree (Binary Indexed Tree): Range Sum Query, Range Update Operations O(log N)?": True,
-    "B-Trees / B+ Trees Data Structures: External Memory indexing disk IO block read operations efficiency?": False,
+    "B-Trees / B+ Trees Data Structures: External Memory indexing disk IO block read operations efficiency?": True,
     "Red-Black Tree vs AVL Tree Self-Balancing Binary Search Trees rotation rebalancing comparison?": False,
     "A* Search Algorithm Graph Traversal Heuristic Evaluation Shortest Path Pathfinding Game AI?": False,
     "Tarjan's Algorithm / Kosaraju's Algorithm Strongly Connected Components (SCC) in Directed Graphs?": False,
