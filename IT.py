@@ -927,7 +927,7 @@ MicroservicesArchitecture = {
     "Distributed Lock Management Across Services Redlock Zookeeper Consensus State Synchronization?": True,
     "Zero Trust Security Model mTLS Service-to-Service Authentication OAuth2 Token Exchange Protocol (JWT)?": True,
     "Contract Testing Consumer-Driven Contracts (Pact Framework) API Schema Evolution Breaking Changes Prevention?": True,
-    "Asynchronous Event-Driven Microservices Backpressure Management Message Dead Letter Queues (DLQ)?": False,
+    "Asynchronous Event-Driven Microservices Backpressure Management Message Dead Letter Queues (DLQ)?": True,
     "Microservices Health Check Patterns Liveness, Readiness, Startup Probes Kubernetes Pod Lifecycle?": False,
     "Bulkhead Pattern Thread Pool Isolation Preventing One Failing Dependency Consuming System Threads?": False,
     "Microservices Load Balancing Algorithms Least Connections, Round Robin, Consistent Hashing Dynamic Re-routing?": False,
