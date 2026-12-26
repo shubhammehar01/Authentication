@@ -465,7 +465,7 @@ GandhiMarch = {
     'Tolstoy Farm South Africa me establish ki gayi thi.': True,
     'Phoenix Settlement bhi wahi banayi gayi thi.': True,
     'Mahatma title unhe Rabindranath Tagore ne diya tha.': True,
-    'Father of the Nation unhe Netaji Subhas Chandra Bose ne kaha tha.': False,
+    'Father of the Nation unhe Netaji Subhas Chandra Bose ne kaha tha.': True,
     'Chauri Chaura incident ke baad non-cooperation roka gaya tha.': False,
     'Rowlatt Act ke against protest nationwide hua tha.': False,
     'Jallianwala Bagh massacre ne freedom struggle ko intense kar diya tha.': False,
