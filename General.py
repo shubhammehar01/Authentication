@@ -680,7 +680,7 @@ ScientistExperiments = {
     'Bohr atomic model quantum orbits explain karta hai.': True,
     'Periodic table Mendeleev ne elements arrange karke banai thi.': True,
     'Haber-Bosch process synthetic ammonia fertilizer banati hai.': True,
-    'Polymers aur plastics ki discovery modern material science badal di.': False,
+    'Polymers aur plastics ki discovery modern material science badal di.': True,
     'Superconductivity experiments extremely low temperatures par hote hain.': False,
     'Nuclear fission experiments atomic energy discover karte hain.': False,
     'Particle accelerators subatomic particles ko high speed par collide karate hain.': False,
