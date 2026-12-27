@@ -347,7 +347,7 @@ React = {
     "React Prop Drilling solutions Context API vs State Management libraries vs Component Composition?": True,
     "React Strict Mode double rendering execution detection side-effects detection in development?": True,
     "React Server Side Rendering (SSR) vs Static Site Generation (SSG) vs Incremental Static Regeneration (ISR)?": True,
-    "React Forwarding Refs (`React.forwardRef`, `useImperativeHandle`) child component imperative API exposure?": False,
+    "React Forwarding Refs (`React.forwardRef`, `useImperativeHandle`) child component imperative API exposure?": True,
     "React Key Prop importance list elements rendering reconciliation algorithm ID mutation warnings fix?": False,
     "React Micro-Frontend Architecture routing, global state sharing, CSS isolation strategies?": False,
     "React Testing Library vs Enzyme: Component Behavioral Testing vs Implementation Detail Testing approach?": False,
