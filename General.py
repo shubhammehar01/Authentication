@@ -41,7 +41,7 @@ AnimalPicture = {
     'Dog ki smell power human se 10,000 guna zyada hoti hai.': True,
     'Squirrel ki teeth kabhi badhna band nahi karte.': True,
     'Goat ki rectangular pupils hoti hain jisse wide vision milta hai.': True,
-    'Hippopotamus paani ke andar bhi saans rok kar so sakta hai.': False,
+    'Hippopotamus paani ke andar bhi saans rok kar so sakta hai.': True,
     'Rabbit bina apna sir gumaaye piche ka bhi dekh sakta hai.': False,
     'Leopard ped par badi aasani se chad sakta hai.': False,
     'Vulture ki digestion power itni strong hoti hai ki wo bacteria destroy kar dete hain.': False,
