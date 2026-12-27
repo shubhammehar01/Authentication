@@ -777,7 +777,7 @@ Git = {
     "Git Tagging: Lightweight vs Annotated Tags production release versioning tags management?": True,
     "Git Clean (`git clean -fd`) removing untracked files build artifacts working directory cleanup?": True,
     "Git Monorepo Management Tooling (Nx, Turborepo, Lerna) partial checkout performance scaling?": True,
-    "Git Commit Message Conventions (Conventional Commits) Automated Semantic Versioning Changelog generation?": False,
+    "Git Commit Message Conventions (Conventional Commits) Automated Semantic Versioning Changelog generation?": True,
     "Git Default Editor Configuration, Alias Configuration workflow command shortcuts customization?": False,
     "Git Diff comparisons (`git diff index working`, `git diff branchA..branchB`, `branchA...branchB`)?": False,
     "Git Merge Conflict in Binary Files (Images, Compiled Artifacts) resolution strategies (`--ours`, `--theirs`)?": False,
