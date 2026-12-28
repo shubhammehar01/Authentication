@@ -255,7 +255,7 @@ SeaCreature = {
     'Narwhal ko ocean ka unicorn kaha jata hai unke long tusk ki wajah se.': True,
     'Sea otter shell todne ke liye stones use karte hain.': True,
     'Pelican samundar ke upar se dive karke fish pakadte hain.': True,
-    'Albatross bina wings hillae ghanto tak fly kar sakte hain.': False,
+    'Albatross bina wings hillae ghanto tak fly kar sakte hain.': True,
     'Penguin underwater fast swim karte hain wings ki jagah flippers se.': False,
     'Giant squid deep ocean me rehta hai aur mythos ka part raha hai.': False,
     'Vampire squid oxygen-poor deep water me survive karta hai.': False,
