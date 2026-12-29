@@ -156,7 +156,7 @@ IndiaPak = {
     'Dono desho me youth population ka bada percentage hai.': True,
     'Environmental issues jaise smog shared problem hain.': True,
     'Space cooperation par bhi past me discussions hue hain.': True,
-    'Geopolitical importance South Asia region me critical hai.': False
+    'Geopolitical importance South Asia region me critical hai.': True
 }
 
 # 4. NaturalDisaster (50 items)
