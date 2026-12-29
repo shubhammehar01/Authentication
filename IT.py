@@ -79,7 +79,7 @@ Python = {
     "Slot allocation using __slots__ memory overhead ko billions of instances instantiate karte waqt kaise reduce karti hai?": True,
     "Pytest fixture scoping (session, module, function) aur dependency injection automated test suite speedup me kaise help karte hain?": True,
     "Virtual Environment isolation (venv/poetry/conda) dependency pollution aur deployment version mismatches kaise avoid karta hai?": True,
-    "Python Descriptors (__get__, __set__) ka use Framework Design me ORM properties manage karne ke liye kaise hota hai?": False,
+    "Python Descriptors (__get__, __set__) ka use Framework Design me ORM properties manage karne ke liye kaise hota hai?": True,
     "Python Circular Imports dependency design flaw ko refactoring aur deferred imports ke dwara kaise solve karein?": False,
     "String immutability and interning algorithm (sys.intern) internal memory allocation ko re-use kaise karta hai?": False,
     "Python Subprocess execution deadlock risks stdout/stderr buffer fillup hone par stdout PIPE manage karke kaise avoid karein?": False,
