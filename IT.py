@@ -38,7 +38,7 @@ Java = {
     "Marker Interfaces (like Serializable) ka modern Java annotations ke compare me kya significance hai?": True,
     "Java 17 Pattern Matching for switch and instanceof se code refactoring kaise streamline karein?": True,
     "Dynamic Proxies (JDK Proxies vs ByteBuddy/CGLIB) ka AOP frameworks me kya role hai?": True,
-    "BigInteger aur BigDecimal heavy financial calculations me accuracy maintain karne ke liye precision handling kaise karte hain?": False,
+    "BigInteger aur BigDecimal heavy financial calculations me accuracy maintain karne ke liye precision handling kaise karte hain?": True,
     "StackOverflowError runtime pe recursive algorithms me handle karne ke liye Tail Call Optimization ya Iteration me refactor kaise karein?": False,
     "PhantomReferences aur Cleaner API ka use Phantom Reachability detect karne me kaise hota hai?": False,
     "CountDownLatch vs CyclicBarrier vs Semaphore: Concurrency synchronization problems me right primitive kaise choose karein?": False,
