@@ -360,7 +360,7 @@ CivilizationAncientPeople = {
     'Bronze Age me metal tools aur weapons banna shuru hue the.': True,
     'Iron Age ke aane se farming aur warfare advance ho gayi.': True,
     'Megrilithic tombs ancient burial sites kehte hain.': True,
-    'Terracotta Army China me emperor ke sath bury ki gayi thi.': False,
+    'Terracotta Army China me emperor ke sath bury ki gayi thi.': True,
     'Machu Picchu Inca city high mountains par sthit hai.': False,
     'Chichen Itza Maya pyramid equinox ke din shadow snake banata hai.': False,
     'Alexandria library ancient world ka knowledge hub tha.': False,
