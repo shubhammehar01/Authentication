@@ -361,7 +361,7 @@ CivilizationAncientPeople = {
     'Iron Age ke aane se farming aur warfare advance ho gayi.': True,
     'Megrilithic tombs ancient burial sites kehte hain.': True,
     'Terracotta Army China me emperor ke sath bury ki gayi thi.': True,
-    'Machu Picchu Inca city high mountains par sthit hai.': False,
+    'Machu Picchu Inca city high mountains par sthit hai.': True,
     'Chichen Itza Maya pyramid equinox ke din shadow snake banata hai.': False,
     'Alexandria library ancient world ka knowledge hub tha.': False,
     'Colossus of Rhodes ancient world ka giant statue tha.': False,
