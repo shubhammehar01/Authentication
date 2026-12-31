@@ -466,7 +466,7 @@ GandhiMarch = {
     'Phoenix Settlement bhi wahi banayi gayi thi.': True,
     'Mahatma title unhe Rabindranath Tagore ne diya tha.': True,
     'Father of the Nation unhe Netaji Subhas Chandra Bose ne kaha tha.': True,
-    'Chauri Chaura incident ke baad non-cooperation roka gaya tha.': False,
+    'Chauri Chaura incident ke baad non-cooperation roka gaya tha.': True,
     'Rowlatt Act ke against protest nationwide hua tha.': False,
     'Jallianwala Bagh massacre ne freedom struggle ko intense kar diya tha.': False,
     'Khilafat movement me Muslim leaders ke sath alliance hua tha.': False,
