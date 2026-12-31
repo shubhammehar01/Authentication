@@ -90,7 +90,7 @@ War = {
     'Medal of Honor bravery ke liye diya jane wala top award hai.': True,
     'Pyrrhic victory aisi jeet hoti hai jisme nuksan bahut zyada hota hai.': True,
     'Treaty of Versailles ne WWI ko khatam kiya tha.': True,
-    'Blitzkrieg tactic fast German military attack ke liye thi.': False,
+    'Blitzkrieg tactic fast German military attack ke liye thi.': True,
     'Code talkers WWII me unbreakable languages use karte the.': False,
     'Fortifications cities ko secure rakhne ke liye banayi jaati thin.': False,
     'Mercenaries paise ke liye ladne wale soldiers hote hain.': False,
