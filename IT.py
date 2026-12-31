@@ -609,7 +609,7 @@ AIAPIIntegration = {
     "Enterprise AI Compliance: Data Retention Policies, Zero Data Retention (ZDR) SLA Verification?": True,
     "Local Open Source Model Self-Hosting (vLLM/Ollama) vs Cloud API Cost Performance SLA comparison?": True,
     "Speech-to-Text (STT) + LLM + Text-to-Speech (TTS) Real-Time Voice Bot Architecture Latency Reduction?": True,
-    "LLM Context Caching (Prompt Caching APIs) reducing repeat static system instructions cost?": False,
+    "LLM Context Caching (Prompt Caching APIs) reducing repeat static system instructions cost?": True,
     "AI API Versioning Model Deprecation Handling Schema Backward Compatibility Strategies?": False,
     "Cross-Region AI API Routing Global Endpoints High Availability Dynamic Latency Failover?": False,
     "AI Code Generation API Integration Code Execution Sandbox (Docker / E2B) Security Constraints?": False,
