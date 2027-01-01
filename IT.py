@@ -81,7 +81,7 @@ Python = {
     "Virtual Environment isolation (venv/poetry/conda) dependency pollution aur deployment version mismatches kaise avoid karta hai?": True,
     "Python Descriptors (__get__, __set__) ka use Framework Design me ORM properties manage karne ke liye kaise hota hai?": True,
     "Python Circular Imports dependency design flaw ko refactoring aur deferred imports ke dwara kaise solve karein?": True,
-    "String immutability and interning algorithm (sys.intern) internal memory allocation ko re-use kaise karta hai?": False,
+    "String immutability and interning algorithm (sys.intern) internal memory allocation ko re-use kaise karta hai?": True,
     "Python Subprocess execution deadlock risks stdout/stderr buffer fillup hone par stdout PIPE manage karke kaise avoid karein?": False,
     "Pickle serialization risks aur why Json/Protobuf are preferred choices for untrusted external payloads?": False,
     "F-strings performance optimization back-end evaluation me standard % formatting ya str.format se fast kyun hai?": False,
