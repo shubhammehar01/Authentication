@@ -91,7 +91,7 @@ War = {
     'Pyrrhic victory aisi jeet hoti hai jisme nuksan bahut zyada hota hai.': True,
     'Treaty of Versailles ne WWI ko khatam kiya tha.': True,
     'Blitzkrieg tactic fast German military attack ke liye thi.': True,
-    'Code talkers WWII me unbreakable languages use karte the.': False,
+    'Code talkers WWII me unbreakable languages use karte the.': True,
     'Fortifications cities ko secure rakhne ke liye banayi jaati thin.': False,
     'Mercenaries paise ke liye ladne wale soldiers hote hain.': False,
     'Ballistic missiles intercontinental targets ko hit kar sakti hain.': False,
