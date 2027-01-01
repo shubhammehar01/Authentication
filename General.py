@@ -199,7 +199,7 @@ NaturalDisaster = {
     'Meteorological departments weather forecasting karte hain.': True,
     'Red cross disaster relief operations me lead karti hai.': True,
     'Building codes earthquake-resistant structures ke liye hote hain.': True,
-    'Evacuation plans disaster management ka important part hain.': False,
+    'Evacuation plans disaster management ka important part hain.': True,
     'Climate change extreme weather events ko badha raha hai.': False,
     'Saffir-Simpson scale hurricanes ki category measure karti hai.': False,
     'Fujita scale tornadoes ki strength measure karti hai.': False,
