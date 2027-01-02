@@ -256,7 +256,7 @@ SeaCreature = {
     'Sea otter shell todne ke liye stones use karte hain.': True,
     'Pelican samundar ke upar se dive karke fish pakadte hain.': True,
     'Albatross bina wings hillae ghanto tak fly kar sakte hain.': True,
-    'Penguin underwater fast swim karte hain wings ki jagah flippers se.': False,
+    'Penguin underwater fast swim karte hain wings ki jagah flippers se.': True,
     'Giant squid deep ocean me rehta hai aur mythos ka part raha hai.': False,
     'Vampire squid oxygen-poor deep water me survive karta hai.': False,
     'Cone snail ka venom human ke liye fatal ho sakta hai.': False,
