@@ -449,7 +449,7 @@ AWS = {
     "AWS SNS (Simple Notification Service) Pub/Sub fan-out architecture SQS Lambda HTTP targets integration?": True,
     "AWS EventBridge (CloudWatch Events) Event-Driven Architecture microservices event bus routing filtering?": True,
     "AWS CloudTrail API Logging Security Auditing, GuardDuty Threat Detection Automated Remediation actions?": True,
-    "AWS Infrastructure as Code (IaC): Terraform vs AWS CloudFormation / CDK drift detection state locking?": False,
+    "AWS Infrastructure as Code (IaC): Terraform vs AWS CloudFormation / CDK drift detection state locking?": True,
     "AWS VPC Peering vs AWS Transit Gateway multi-VPC enterprise network routing hub-and-spoke setup?": False,
     "AWS Direct Connect vs Site-to-Site VPN hybrid cloud enterprise connectivity failover backup setup?": False,
     "AWS WAF (Web Application Firewall) OWASP Top 10 rules rate-based blocking Bot Control protection?": False,
