@@ -391,7 +391,7 @@ Docker = {
     "Docker Image Scanning Tools (Trivy, Grype, Docker Scout) vulnerability evaluation CI/CD pipeline integration?": True,
     "Docker Container Zombie Processes PID 1 init process problem `tini` / `--init` signal handling termination?": True,
     "Docker Swarm vs Kubernetes basic container orchestration, services, stack deployments scaling trade-offs?": True,
-    "Docker Buildx Multi-Architecture Images (amd64, arm64) cross-compilation pipeline deployment?": False,
+    "Docker Buildx Multi-Architecture Images (amd64, arm64) cross-compilation pipeline deployment?": True,
     "Docker Container Inspection `docker inspect`, `docker stats`, `docker logs`, `docker exec` troubleshooting commands?": False,
     "Docker Container Network Troubleshooting DNS resolution failure inside containers custom bridge configuration?": False,
     "Docker Volume Backup and Restore strategies migration data volume containers between hosts?": False,
